@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+.idea/
+.vscode/
+
+data/
+MSRS_train/
+checkpoint/
+test_result/
+models/
+
+.DS_Store
+Thumbs.db
